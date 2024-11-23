@@ -2,6 +2,8 @@ import json
 import os
 from datetime import datetime
 
+import utils.transport
+import utils.session
 class AsistenteFinanzasPersonales:
     def __init__(self):
         self.archivo_datos = "datos_financieros.json"
